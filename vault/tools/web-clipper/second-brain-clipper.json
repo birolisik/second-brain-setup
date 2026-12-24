@@ -1,0 +1,46 @@
+{
+	"schemaVersion": "0.1.0",
+	"name": "second-brain",
+	"behavior": "create",
+	"noteContentFormat": "## My note\n\n\n## Highlights\n\n{{highlights}}\n\n## Page\n\n{{content}}",
+	"properties": [
+		{
+			"name": "title",
+			"value": "{{title}}",
+			"type": "text"
+		},
+		{
+			"name": "url",
+			"value": "{{url}}",
+			"type": "text"
+		},
+		{
+			"name": "site",
+			"value": "{{domain}}",
+			"type": "text"
+		},
+		{
+			"name": "author",
+			"value": "{{author}}",
+			"type": "text"
+		},
+		{
+			"name": "published",
+			"value": "{{published|date:\"YYYY-MM-DD\"}}",
+			"type": "text"
+		},
+		{
+			"name": "date",
+			"value": "{{date|date:\"YYYY-MM-DD HH:mm\"}}",
+			"type": "text"
+		},
+		{
+			"name": "bucket",
+			"value": "",
+			"type": "text"
+		}
+	],
+	"triggers": [],
+	"noteNameFormat": "{{date|date:\"YYYY-MM-DD\"}}-{{title|safe_name|lower|replace:\" \":\"-\"|slice:0,40}}-{{date|date:\"HHmmss\"}}",
+	"path": "inbox/web"
+}

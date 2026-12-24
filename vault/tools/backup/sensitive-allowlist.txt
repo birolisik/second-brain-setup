@@ -1,0 +1,4 @@
+# Allowlist for the safety checks of the GitHub copy (tools/backup.py, checks d and e).
+# One fingerprint per line (file + word + the line itself); text after # is a short comment.
+# Do not write sensitive information in a comment: this file goes into the GitHub copy.
+# A line "path: folder/" takes that folder out of the word check completely; only with the user's approval.

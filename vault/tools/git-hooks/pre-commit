@@ -1,0 +1,10 @@
+#!/bin/sh
+# Second brain pre-commit: secret scan of the files about to be committed.
+# Setup (once per repo): git config core.hooksPath tools/git-hooks
+
+PY=python
+"$PY" -c "" >/dev/null 2>&1 || PY=python3
+"$PY" -I -X utf8 tools/scan_secrets.py --staged || {
+  echo "STOPPED: possible secret. If it is real, mask it with [REDACTED]; if it is a false positive, add the fingerprint to tools/secret-allowlist.txt." >&2
+  exit 1
+}

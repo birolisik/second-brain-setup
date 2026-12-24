@@ -1,0 +1,9 @@
+# Paths that stay out of the GitHub copy (tools/backup.py github). One path per line.
+# They are kept only in the full backup. Lines in index.md that point to these paths are removed from the copy too.
+# Add your own private folders here.
+wiki/private
+wiki/me
+raw/chatgpt
+raw/claude
+raw/notion
+raw/import-ai

@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "files": {
+    ".gitattributes": "742b9e750b80b6410522fa5d4a4ea1f6c9d1374e1b92357d9a09c39a526dd0be",
+    "AGENTS.md": "bc2b2ed5b460652f5bc11fa4e7808b836082cea45cd47d81b56ed146402e853b",
+    ".claude/agents/librarian.md": "af6863fbe063ecc350516cd719945365b27a66fee41eb2c63d00422ec709c98c",
+    ".claude/skills/vault-capture/SKILL.md": "909ab38b46760823f400b9d14130823cef979699a59c27be7bb4ddb32c9854d3",
+    "agents/_template.md": "d540faa1e448b001f3dc734011b694d5d5ecb6398c2473f7a5e7de088a61cc9d",
+    "engine/RULES.md": "a439b36140ab82357997a7a4080f6cb08dcece2319305cc8ddd8a2fb70acdcb2",
+    "engine/VERSION": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03",
+    "engine/rule-details.md": "bbc51fbc64415d8ac83c190b74ba55669451f40e3a029204147cd78ca403ec66",
+    "engine/settings.template.json": "f00f2c4064ed4b8e5ec5f923626df2c7ce6526f559a2f811a6efedcd504a5f9f",
+    "tools/backup.py": "79a604a91967ed2389868a85ad4222bfac1cbc0e9f660f52e3704f01e52abcfc",
+    "tools/health.py": "f04f63ca25874ac3cd92635af2e7b4499c4c5fd021fd9f2b4723bc59c4235d92",
+    "tools/lint.py": "6d20518a964344b4896c7e959188868d1ac5652d3857c3763f2389a3cae04063",
+    "tools/scan_secrets.py": "99c0de68aba51cd41709b8165de7fac02e19e83b9fe886625c6fc5197327b1e0",
+    "tools/backup/README.md": "559804a6fa81deab57b76a4e99d23ada2d1caa99d59d042e3856e6ef8a0d722d",
+    "tools/git-hooks/pre-commit": "bcbfe5afd1d1abda94c7e16806dd3db77d468dee97945b11a581012f7691da4e",
+    "tools/hooks/lock.py": "edbe06a62ce63c405abbc7595559e7e0b7ec0511e112774a6117569f67e78388",
+    "tools/hooks/session_end.py": "be295c73e29348b0da4adf4555ff6e7d072488e66ef4b34931453598efbfc91e",
+    "tools/hooks/session_start.py": "bac16b7e96e82eff55b7d98837b3688544a6d30d847060a1ef4d7c45079dc68a",
+    "tools/import-ai/README.md": "e40c1ef8c86e52be3da9fe59275bb6050fcdb9050a4073477a8323b773cc0071",
+    "tools/web-clipper/README.md": "d37a8b10ddacce4629ef9e9ef9d2732a2bf164cdbca149a2e6ae2adbac56a312",
+    "tools/web-clipper/second-brain-clipper.json": "f098572b804953baae14df68494f12cee82aa7b8806360788a4d3c5d7c16c054"
+  }
+}

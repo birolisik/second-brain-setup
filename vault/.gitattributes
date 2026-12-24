@@ -1,0 +1,5 @@
+# Line endings: Obsidian saves .md files with LF; git keeps LF too. Shell hooks need LF.
+# raw/ is untouched: no conversion, files are kept byte for byte.
+*.md text eol=lf
+tools/git-hooks/* text eol=lf
+raw/** -text

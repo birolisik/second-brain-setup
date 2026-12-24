@@ -1,0 +1,17 @@
+.obsidian/workspace*.json
+.obsidian/graph.json
+.trash/
+workspace/*/tmp/
+
+# Daily record of the update check (specific to this computer)
+workspace/.update-check.json
+
+# Python cache, environment files, local settings
+__pycache__/
+*.pyc
+.env
+.env.*
+.claude/settings.local.json
+
+# Word list for the backup safety check: contains private names, never goes to git or the GitHub copy
+tools/backup/sensitive-words.txt
