@@ -2,7 +2,7 @@
 
 > **Claude Code** reads this file and follows it step by step. If you are a person, see `README.md` (English) or `README.tr.md` (Türkçe).
 
-Repo: `https://github.com/birolisik/ikinci-beyin-kur` · the `main` branch is always the latest released version.
+Repo: `https://github.com/birolisik/second-brain-setup` · the `main` branch is always the latest released version.
 
 ## How you work (during the whole setup)
 
@@ -72,7 +72,7 @@ If an answer contains something sensitive such as a password or an ID number, do
 ## Step 4 — Download the package and install
 
 1. Download the template to the temporary folder of the operating system (not into the vault):
-   `git clone --depth 1 https://github.com/birolisik/ikinci-beyin-kur.git "<TEMP>/second-brain-package"`
+   `git clone --depth 1 https://github.com/birolisik/second-brain-setup.git "<TEMP>/second-brain-package"`
 2. Write the answers to `<TEMP>/second-brain-answers.json` as UTF-8:
    ```json
    {"language": "", "name": "", "call_me": "", "about": "", "work": "", "expectations": "", "sources": "",

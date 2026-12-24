@@ -38,7 +38,7 @@ Notların, konuşmaların, kararların ve kuralların tek bir klasörde birikir;
 3. **Şu mesajı yapıştır:**
 
 ```
-https://github.com/birolisik/ikinci-beyin-kur adresindeki INSTALL.md dosyasını oku ve ikinci beynimi bu klasöre kur.
+https://github.com/birolisik/second-brain-setup adresindeki INSTALL.md dosyasını oku ve ikinci beynimi bu klasöre kur.
 ```
 
 Claude gerisini halleder:

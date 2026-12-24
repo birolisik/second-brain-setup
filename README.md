@@ -38,7 +38,7 @@ Your notes, conversations, decisions and rules build up in one folder. **Claude*
 3. **Paste this message:**
 
 ```
-Read INSTALL.md at https://github.com/birolisik/ikinci-beyin-kur and set up my second brain in this folder.
+Read INSTALL.md at https://github.com/birolisik/second-brain-setup and set up my second brain in this folder.
 ```
 
 Claude does the rest:
